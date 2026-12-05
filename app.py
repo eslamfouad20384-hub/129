@@ -102,15 +102,12 @@ EGX100 = [
 "PRMH.CA",
 "UNIP.CA",
 "ICLE.CA",
-"MEGM.CA",
 "EASB.CA",
 "APSW.CA",
 "MOED.CA",
 "KWIN.CA",
-"RUBX.CA",
     "RMDA.CA",
     "OIH.CA",
-    "SPHT.CA",
     "SDTI.CA",
     "GTWL.CA",
     "CFGH.CA",
@@ -137,7 +134,6 @@ EGX100 = [
     "NEDA.CA",
     "EPPK.CA",
     "GMCI.CA",
-    "GPPL.CA", 
     "ADPC.CA",  
     "OBRI.CA",
     "RREI.CA",
@@ -167,8 +163,6 @@ EGX100 = [
 
 "ICID.CA",
 "IDRE.CA",
-
-"LCSW.CA",
 "MOSC.CA",
     
     "OLFI.CA", "SKPC.CA", "AMER.CA", "TALM.CA", "ALUM.CA",
@@ -179,7 +173,7 @@ EGX100 = [
     "MPCO.CA", "ELSH.CA", "MEPA.CA", "ODIN.CA", "EGAS.CA",
     "RACC.CA", "PRCL.CA", "BINV.CA", "MCQE.CA",
     "MOIL.CA", "NIPH.CA", "ISPH.CA", "DSCW.CA", "AALR.CA",
-    "UNIT.CA", "PHAR.CA", "TRTO.CA", "CAED.CA", "CSAG.CA",
+    "UNIT.CA", "PHAR.CA", "CAED.CA", "CSAG.CA",
     "ICFC.CA", "ELKA.CA",
     "ATLC.CA", "COSG.CA", "AMPI.CA", "COPR.CA", "OCPH.CA",
 ]
