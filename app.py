@@ -140,7 +140,7 @@ EGX100 = [
     "RKAZ.CA",
     "SEIG.CA",
     "SNFC.CA",
-
+    "CRST.CA",
 
 
 "WKOL.CA",
