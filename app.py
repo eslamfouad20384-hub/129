@@ -73,7 +73,7 @@ EGX100 = [
     "EFIH.CA", "AMES.CA", "INEG.CA",
     "BTFH.CA", "BIOC.CA",
     "CLHO.CA", "MBSC.CA",  
-    "MTIE.CA", "EGTS.CA", "EGSA.CA", 
+    "MTIE.CA", "EGTS.CA", 
     "MHOT.CA", "EGBE.CA", "IFAP.CA", "PRDC.CA",
     "MIPH.CA", "MPCI.CA", "MOIN.CA", "ISMQ.CA",
     "AXPH.CA", "PHTV.CA", "CPCI.CA",
