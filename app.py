@@ -104,7 +104,6 @@ EGX100 = [
     "GSSC.CA",
     "WCDF.CA",
     "MFSC.CA",
-    "SAIB.CA",
     "ACGC.CA",
     "UEFM.CA",
     "KZPC.CA",
