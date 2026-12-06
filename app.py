@@ -253,7 +253,6 @@ EGX100 = [
     "AALR.CA",
     "UNIT.CA",
     "PHAR.CA",
-    "TRTO.CA",
     "CAED.CA",
     "CSAG.CA",
     "ICFC.CA",
