@@ -159,7 +159,6 @@ EGX100 = [
     "RUBX.CA",
     "PRMH.CA",
     "UNIP.CA",
-    "ICLE.CA",
     "EASB.CA",
     "APSW.CA",
     "MOED.CA",
